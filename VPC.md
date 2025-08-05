@@ -31,16 +31,16 @@ Public subnet setup	Enables external access while keeping private data safe
 Resilient routing	Ensures service remains accessible over internet
  
 ## Summary of Best Practices
-•	Always tag your VPCs and subnets for easier management and billing.
-•	Use public subnets for internet-facing components (with proper security groups).
-•	Leverage private subnets with NAT Gateway for internal workloads requiring outbound access.
-•	Use strict security group rules—avoid overly broad access permissions.
-•	Maintain a clean separation of route tables for public versus private traffic.
+	> Always tag your VPCs and subnets for easier management and billing.
+	> Use public subnets for internet-facing components (with proper security groups).
+	> Leverage private subnets with NAT Gateway for internal workloads requiring outbound access.
+	> Use strict security group rules—avoid overly broad access permissions.
+	> Maintain a clean separation of route tables for public versus private traffic.
  
 ## Suggested Next Moves
-•	Extend the architecture to include private subnets with NAT Gateways for backend services.
-•	Add Bastion hosts for secure SSH access to private instances.
-•	Implement auto-scaling groups for high availability of front-end instances.
-•	Integrate CloudWatch alarms, ELBs, and health checks for resilient operations.
+	> Extend the architecture to include private subnets with NAT Gateways for backend services.
+	> Add Bastion hosts for secure SSH access to private instances.
+	> Implement auto-scaling groups for high availability of front-end instances.
+	> Integrate CloudWatch alarms, ELBs, and health checks for resilient operations.
 
 
